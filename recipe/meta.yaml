@@ -3,7 +3,7 @@
 
 package:
   name: r-fmsb
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4c9adab80a36d41887343cdeacf3965967bd4beee6d26afdc476f1647bd3b0a8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
